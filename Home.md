@@ -16,4 +16,4 @@ Welcome to the backend wiki!
 
 # Developing for Shiksha
 
-# UI Design Guidelines%                                                                                                                                                                                     
+# UI Design Guidelines
