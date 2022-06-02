@@ -16,8 +16,8 @@ The below is the folder structure for a module and
 ```
 /student
 /student/controller.ts (has all the routes for student)
+/student/dto/student.dto.ts (The interface / model for the student entity)
 /student/dto/student-response.dto.ts (Has the DTO interface for the API response)
-/student/interfaces/student.interface.ts (The interface / model for the student entity)
 ..
 ..
 
