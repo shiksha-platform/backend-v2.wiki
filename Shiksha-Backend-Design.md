@@ -1,3 +1,7 @@
+Shiksha includes modular frontends, which can be integrated with an existing backend using adapters. 
+
+<img width="883" alt="image" src="https://user-images.githubusercontent.com/73831409/177383057-37cfb8ad-3168-45db-a46d-f5f8d1d48ae0.png">
+
 The Shiksha backend is a suite of REST APIs implemented using nodejs. The backend APIs conform to the schemas defined as part of the Shiksha Ecosystem. While the request and response of the APIs is pre-defined, deployers can use "adapters" to connect these APIs to their existing data sources which may be either databases or another application that provides APIs.
 
 The image below demonstrates how an adopter may write an attendance adapter.
