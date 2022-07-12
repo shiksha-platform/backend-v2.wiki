@@ -8,6 +8,8 @@ The image below demonstrates how an adopter may write an attendance adapter.
 
 ![Shiksha Backend drawio](https://user-images.githubusercontent.com/429363/157816457-d6bb4935-40f5-4cee-a328-0a6bbb803456.svg)
 
+![image](https://user-images.githubusercontent.com/56133783/178441450-fd15bf2e-12e6-4aee-9a08-80232dc0af50.png)
+
 
 ## Authentication
 The Shiksha backend will not provide any authentication. Instead, deployers implement an OpenID compliant authentication service, which will be used by the frontend. Once the user is logged into the frontend, the token received from the authentication service is passed to all the middleware API requests. The middleware passes on the token to the adapter, which can further pass it on to the backend for validation.
