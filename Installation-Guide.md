@@ -27,7 +27,7 @@ Run it
 Install dependencies
                  npm install
 
-                npm run start:dev
+npm run start:dev
 
 Test it
 Browse
