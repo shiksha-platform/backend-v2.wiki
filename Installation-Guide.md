@@ -25,9 +25,14 @@ origin  https://github.com/Your_Username/backend-v2.git (push)
 
 Run it
 Install dependencies
-                 npm install
 
+```
+npm install
+```
+
+```
 npm run start:dev
+```
 
 Test it
 Browse
